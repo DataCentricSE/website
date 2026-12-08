@@ -1,0 +1,78 @@
+baseURL = "https://www.datacentricse.com/"
+locale = "en"
+title = "Data-Centric Systems Engineering"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[params]
+  description = "Data-Centric Systems Engineering research lab at the Department of Process Engineering, University of Pannonia, Veszprém."
+  email = "kummer.alex@mk.uni-pannon.hu"
+  linkedin = "https://www.linkedin.com/in/data-centric-systems-engineering-7aba87396/"
+  github = "https://github.com/DataCentricSE"
+  affiliation = "Department of Process Engineering, University of Pannonia"
+  address = "Egyetem u. 10, 8200 Veszprém, Hungary"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.goldmark.parser.attribute]
+  block = true
+
+# ---------------------------------------------------------------- navigation
+[[menus.main]]
+  name = "Home"
+  pageRef = "/"
+  weight = 10
+[[menus.main]]
+  name = "About us"
+  identifier = "about"
+  pageRef = "/about-us/members"
+  weight = 20
+[[menus.main]]
+  name = "Members"
+  parent = "about"
+  pageRef = "/about-us/members"
+  weight = 1
+[[menus.main]]
+  name = "News"
+  parent = "about"
+  pageRef = "/about-us/news"
+  weight = 2
+[[menus.main]]
+  name = "Open positions"
+  parent = "about"
+  pageRef = "/about-us/open-positions"
+  weight = 3
+[[menus.main]]
+  name = "Programs and data"
+  parent = "about"
+  pageRef = "/about-us/programs-and-data"
+  weight = 4
+[[menus.main]]
+  name = "Trainings"
+  pageRef = "/trainings"
+  weight = 30
+[[menus.main]]
+  name = "Projects"
+  identifier = "projects"
+  pageRef = "/projects/industrial-projects"
+  weight = 40
+[[menus.main]]
+  name = "Industrial Projects"
+  parent = "projects"
+  pageRef = "/projects/industrial-projects"
+  weight = 1
+[[menus.main]]
+  name = "PhD Researches"
+  parent = "projects"
+  pageRef = "/projects/phd-researches"
+  weight = 2
+[[menus.main]]
+  name = "MSc Theses - Researches"
+  parent = "projects"
+  pageRef = "/projects/msc-theses-researches"
+  weight = 3
+[[menus.main]]
+  name = "Publications"
+  pageRef = "/publications"
+  weight = 50

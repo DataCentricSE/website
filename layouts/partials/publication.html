@@ -1,0 +1,19 @@
+{{/* One publication entry. Context: a map from data/publications.yaml */}}
+<article class="pub" id="{{ .id }}">
+  {{ with .image }}<img class="pub-img" src="{{ . | relURL }}" alt="" loading="lazy">{{ end }}
+  <div class="pub-body">
+    <h3><a href="#{{ .id }}" class="anchor">{{ .title }}</a></h3>
+    {{ with .citation }}<p class="cite">{{ . | markdownify }}</p>{{ end }}
+    <p class="pub-links">
+      {{ with .doi }}<a href="https://doi.org/{{ . }}">DOI: {{ . }}</a>{{ end }}
+      {{ with .url }}<a href="{{ . }}">Full text ↗</a>{{ end }}
+      {{ with .code }}<a href="{{ . }}">Code ↗</a>{{ end }}
+    </p>
+    {{ with .abstract }}
+      <details>
+        <summary>Abstract</summary>
+        <div class="abstract">{{ . | markdownify }}</div>
+      </details>
+    {{ end }}
+  </div>
+</article>

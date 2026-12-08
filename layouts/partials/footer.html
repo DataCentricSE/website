@@ -1,0 +1,15 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <strong>{{ site.Title }}</strong><br>
+      {{ site.Params.affiliation }}<br>
+      {{ site.Params.address }}
+    </div>
+    <div class="footer-links">
+      <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
+      <a href="{{ site.Params.linkedin }}">LinkedIn</a>
+      <a href="{{ site.Params.github }}">GitHub</a>
+    </div>
+  </div>
+  <div class="wrap copyright">© {{ now.Year }} {{ site.Title }}</div>
+</footer>

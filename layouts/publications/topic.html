@@ -1,0 +1,16 @@
+{{ define "main" }}
+{{ $slug := .Params.topic }}
+{{ $pubs := where hugo.Data.publications "topics" "intersect" (slice $slug) }}
+<div class="page-head"><div class="wrap">
+  <p class="eyebrow"><a href="{{ "/publications/" | relURL }}">Publications</a></p>
+  <h1>{{ .Title }}</h1>
+</div></div>
+<div class="wrap prose">
+  {{ .Content }}
+  {{ range sort $pubs "year" "desc" }}
+    {{ partial "publication.html" . }}
+  {{ else }}
+    <p>No publications yet.</p>
+  {{ end }}
+</div>
+{{ end }}

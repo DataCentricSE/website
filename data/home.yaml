@@ -1,0 +1,40 @@
+missions:
+  - verb: Developing
+    text: fully autonomous systems that adapt continuously to changing and uncertain environments
+  - verb: Creating
+    text: data-driven models to enhance decision making and resilience in complex industrial processes
+  - verb: Supporting
+    text: process improvement, optimal and safe operation, and fault detection through the use of industrial data
+  - verb: Exploring
+    text: how emerging artificial intelligence solutions can best support industry and companies to operate efficiently
+
+research_areas:
+  - title: Machine Learning Foundations and Model Architectures
+    summary: Core ML/DL techniques, architectures, and hybrid modeling approaches.
+    items:
+      - Feedforward, Convolutional, Recurrent Neural Networks (FNN, CNN, RNN)
+      - Graph Neural Networks (GNNs)
+      - Generative Adversarial Networks (GANs)
+      - Physics-Informed Neural Networks (PINNs)
+      - Development of hybrid models (integrating ML with first-principle models)
+  - title: Learning Strategy, Experimentation, and Lifecycle Management
+    summary: Designing, training, deploying, and adapting models in real-world systems.
+    items:
+      - "Machine learning lifecycle: from data collection to deployment and model maintenance"
+      - Real-time adaptive learning and agile decision making
+      - Design of experiments (DoE)
+      - Stochastic modeling and optimization
+  - title: Intelligent Systems for Process Control and Optimization
+    summary: ML/AI applications in dynamic systems, and complex decision-making.
+    items:
+      - Advanced process monitoring
+      - Advanced Process Control (APC)
+      - Process optimization and intensification
+      - Reinforcement Learning for solving complex problems (e.g., process design, optimization, control, decision support)
+  # DRAFT (added during migration, the old site had only the heading) - please review
+  - title: Agentic AI
+    summary: LLM-based agents that plan, use tools, and support engineering work.
+    items:
+      - LLM-based agents for engineering workflows and decision support
+      - Tool-using agents connected to process data, simulators, and models
+      - Explainable, human-in-the-loop AI assistance for operators and engineers

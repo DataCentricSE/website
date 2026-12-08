@@ -1,0 +1,20 @@
+{{ define "main" }}
+<div class="page-head"><div class="wrap"><h1>{{ .Title }}</h1></div></div>
+<div class="wrap prose">
+  {{ .Content }}
+  <h2>Topics</h2>
+  <div class="topics">
+    {{ range hugo.Data.topics }}
+      {{ $n := len (where hugo.Data.publications "topics" "intersect" (slice .slug)) }}
+      <a class="topic" href="{{ printf "/publications/%s/" .slug | relURL }}"><span>{{ .title }}</span><small>{{ $n }} {{ cond (eq $n 1) "item" "items" }}</small></a>
+    {{ end }}
+  </div>
+  <h2>All publications</h2>
+  {{ $years := slice }}
+  {{ range hugo.Data.publications }}{{ $years = $years | append .year }}{{ end }}
+  {{ range $y := sort ($years | uniq) "value" "desc" }}
+    <h3 class="year">{{ $y }}</h3>
+    {{ range where hugo.Data.publications "year" $y }}{{ partial "publication.html" . }}{{ end }}
+  {{ end }}
+</div>
+{{ end }}

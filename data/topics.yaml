@@ -1,0 +1,26 @@
+- slug: design-of-experiment
+  title: Design of Experiment
+- slug: process-safety
+  title: Process Safety
+- slug: process-control
+  title: Process Control
+- slug: process-modeling
+  title: Process Modeling
+- slug: process-monitoring
+  title: Process Monitoring and Soft Sensors
+- slug: process-optimization-and-intensification
+  title: Process Optimization and Intensification
+- slug: reaction-engineering
+  title: Reaction Engineering
+- slug: reinforcement-learning
+  title: Reinforcement Learning
+- slug: resilience-engineering
+  title: Resilience Engineering
+- slug: stochastic-systems
+  title: Stochastic Systems
+- slug: symbolic-regression
+  title: Symbolic Regression
+- slug: knowledge-discovery/laboratory-data-analysis
+  title: Knowledge Discovery (Laboratory Data Analysis)
+- slug: phd-theses
+  title: PhD Theses

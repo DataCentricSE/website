@@ -1,0 +1,14 @@
+{{ define "main" }}
+<div class="page-head"><div class="wrap"><h1>{{ .Title }}</h1></div></div>
+<div class="wrap prose">
+  <div class="callout">{{ .Content }}</div>
+  {{ range .Pages.ByDate.Reverse.GroupByDate "2006" }}
+    <h2 class="year">{{ .Key }}</h2>
+    <ul class="news-list">
+      {{ range .Pages }}
+        <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006/01/02" }}</time><div>{{ .Content }}</div></li>
+      {{ end }}
+    </ul>
+  {{ end }}
+</div>
+{{ end }}

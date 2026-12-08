@@ -1,0 +1,48 @@
+# status: current | former. photo: path under static/ (e.g. images/members/alex-kummer.jpg), empty = initials.
+- name: Alex Kummer
+  status: current
+  role: PI of Research Lab
+  photo: ''
+  bio: Alex is a Research Fellow at the Department of Process Engineering at University of Pannonia. He graduated with bachelor's (2014) degree and with master's degree (2016) in Chemical Engineering on Process Engineering faculty. He spent two years (2015-2017) at Nitrogénművek as a process engineer helping to start up and operate the new granulation and neutralizer plants. He recieved his PhD degree (2021) for his research results on process safety and process control related to runaway reactions. He became a Data and Systems Scientist and Industry 4.0 Solution Development Engineer in 2021. His current research focuses on the application of artificial intelligence in systems engineering.
+- name: János Abonyi
+  status: current
+  role: Head of Research Group
+  photo: ''
+  bio: János is a full professor at the Department of Process Engineering at the University of Pannonia in computer science and chemical engineering. He received MEng and PhD degrees in chemical engineering in 1997 and 2000 from the University of Veszprem, Hungary. In 2008, he earned his Habilitation in the field of Process Engineering, and the DSc degree from the Hungarian Academy of Sciences in 2011. In the period of 1999-2000 he was employed at the Control Laboratory of the Delft University of Technology (in the Netherlands). Dr. Abonyi has co-authored more than 250 journal papers and chapters in books and has published five research monographs and one Hungarian textbook about data mining. His research interests include complexity, process engineering, quality engineering, data mining and business process redesign.
+- name: Tamás Kegyes
+  status: current
+  photo: ''
+  bio: Tamás is a researcher at the Faculty of Information Technology at University of Pannonia. He graduated with master's degree in mathematics at the Budapest University of Technology and Economics (2005) and also master's degree in actuarial sciences at Corvinus University of Budapest (2018). He started his PhD studies in 2020 at University of Pannonia. His research interested covers the areas of Machine Learning, Predictive Modelling and their industrial and economical applications. His current research focuses on Reinforcement Learning and Machine Learning applications for Supporting Industry 4.0.
+- name: Bálint Tarcsay
+  status: current
+  photo: ''
+  bio: Bálint is a Research Fellow at the Research Centre for Biochemical, Environmental and Chemical Engineering, specifically at the Department of Process Engineering at the University of Pannonia. He obtained his bachelor's degree (2017) and master's degree (2020) in Chemical Engineering. He obtained his doctorate title in the field of process engineering sciences, more specifically in the subject of developing multivariate statistical anomaly detection algorithms for technological process supervision (2024). He acquired a Data and Systems Scientist and Industry 4.0 Solution Development Engineer degree at the University of Pannonia in 2023. His current research focuses on the application of cutting-edge black- and white box modeling and simulation tools in various related fields of the chemical industry with a focus on wastewater treatment, environmental protection, pharmaceuticals and the cosmetics industry.
+- name: Kinga Szatmári
+  status: current
+  photo: ''
+  bio: Kinga is a PhD student at the Department of Process Engineering at University of Pannonia, supervised by Dr. Alex Kummer and Dr. Sándor Németh. She graduated with bachelor's degree (2021) and master's degree (2023) in chemical engineering. Her research focuses on how to apply reinforcement learning algorithms in chemical industries. Her current research includes resilience-based reinforcement learning and explainable reinforcement learning in chemical process safety.
+- name: Éva Kenyeres
+  status: current
+  photo: ''
+  bio: Éva is a PhD student at the Department of Process Engineering at University of Pannonia, supervised by Dr. Alex Kummer and Dr. János Abonyi. She graduated with bachelor’s (2022) and master’s (2024) degree in chemical engineering at the University of Pannonia. Her area of research focuses on the handling and utilization of uncertain information by algorithms based on stochastic models, including particle filter and importance sampling, and their potential application within an industrial environment. Her current research also deals with sustainability-related problems such as waste management contributing to the circular economy goals.
+- name: Martin Ferenczi
+  status: current
+  photo: ''
+  bio: Martin is pursuing his master's degree in Data Science at the University of Pannonia supervised by Dr. Alex Kummer and Dr. János Abonyi. He graduated with bachelor's (2023) degree in Computer Science at the University of Pannonia. His current research focuses on ensemble deep learning-based classification and parameter identification. His research interest is the application of artificial intelligence in systems engineering.
+- name: Krisztián Kovács
+  status: current
+  photo: ''
+  bio: Krisztián is a Computer Science Operational Engineer student at the Faculty of Information Technology at the University of Pannonia. He has been working in software development for many years and has been involved in several projects in different areas such as web development, application development and data analysis. With the continuous evolution of the industry, he remains committed to learning and implementing new technologies to create more efficient and innovative software solutions. His research focuses on anomaly detection utilizing GAN-based deep learning techniques under the supervision of Dr. Alex Kummer. Anomaly detection is crucial as it enables the identification of unusual patterns or events within data, deviating from the norm. This capability is vital across various applications such as fraud detection, cybersecurity, fault detection in industrial systems, and medical diagnosis. By effectively identifying anomalies, organizations can mitigate risks, enhance the reliability and security of systems, and streamline decision-making processes.
+- name: Zsolt Romhányi
+  status: current
+  photo: ''
+  bio: |-
+    Zsolt Romhányi is an MSc student in Chemical Engineering at the Faculty of Engineering, University of Pannonia (Department of Process Engineering). He earned his BSc degree in Chemical Engineering in January 2025 and continued his studies in the MSc programme from 2025. His work is supervised by Dr. Alex Kummer.
+
+    His research interests lie at the intersection of process engineering and data-centric modelling, with a particular focus on methods that can be deployed when sensitive industrial data cannot be centralized. In his first publication, he explores Federated Learning with Bayesian models under zero-trust constraints. The work studies a federated Naive Bayes pipeline and highlights federated preprocessing (including discretization of continuous variables), deterministic hashing for consistent categorical representation across clients, and aggregation strategies that improve robustness under heterogeneous (non-IID) data.
+
+    Alongside his academic work, he has gained practical experience through industrial training placements in pharmaceutical and food-industry settings. He has also presented student research at a university TDK conference.
+- name: Balázs Fricz
+  status: former
+  photo: ''
+  bio: Balázs was a PhD student at the Department of Process Engineering at University of Pannonia, supervised by Dr. Alex Kummer and Dr. Lajos Nagy. He graduated with bachelor’s (2023) and master’s (2025) degree in Chemical Engineering at the University of Pannonia. His area of research focuses on the application of reinforcement learning to chemical processes, with validation through real life experiments on laboratory scale equipment.

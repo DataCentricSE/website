@@ -1,0 +1,30 @@
+{{ define "main" }}
+<div class="page-head"><div class="wrap"><h1>{{ .Title }}</h1></div></div>
+<div class="wrap">
+  {{ .Content }}
+  {{ range $group := slice "current" "former" }}
+    {{ $people := where hugo.Data.members "status" $group }}
+    {{ if $people }}
+      {{ if eq $group "former" }}<h2 class="section-title">Former members</h2>{{ end }}
+      <div class="members">
+        {{ range $people }}
+          <article class="member" id="{{ urlize .name }}">
+            {{ if .photo }}
+              <img class="avatar" src="{{ .photo | relURL }}" alt="{{ .name }}" loading="lazy">
+            {{ else }}
+              {{ $parts := split .name " " }}
+              <div class="avatar initials" aria-hidden="true">{{ range $parts }}{{ substr . 0 1 }}{{ end }}</div>
+            {{ end }}
+            <div>
+              <h3>{{ .name }}</h3>
+              {{ with .role }}<p class="role">{{ . }}</p>{{ end }}
+              <div class="bio">{{ .bio | markdownify }}</div>
+              {{ with .links }}<p class="member-links">{{ range . }}<a href="{{ .url }}">{{ .name }}</a>{{ end }}</p>{{ end }}
+            </div>
+          </article>
+        {{ end }}
+      </div>
+    {{ end }}
+  {{ end }}
+</div>
+{{ end }}

@@ -1,0 +1,35 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ "/" | relURL }}">
+      <img src="{{ "favicon.svg" | relURL }}" alt="" width="34" height="34">
+      <span>Data-Centric<br>Systems Engineering</span>
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open menu">
+    <label for="nav-toggle" class="nav-toggle-label"><span></span></label>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        {{ $current := . }}
+        {{ range site.Menus.main }}
+          {{ $active := or ($current.IsMenuCurrent "main" .) ($current.HasMenuCurrent "main" .) }}
+          {{ if and (eq .Name "Publications") (not $active) }}
+            {{ $active = hasPrefix $current.RelPermalink "/publications/" }}
+          {{ end }}
+          {{ if and (eq .Identifier "about") (not $active) }}{{ $active = hasPrefix $current.RelPermalink "/about-us/" }}{{ end }}
+          {{ if and (eq .Identifier "projects") (not $active) }}{{ $active = hasPrefix $current.RelPermalink "/projects/" }}{{ end }}
+          <li class="{{ if or .HasChildren (eq .Name "Publications") }}has-sub{{ end }}{{ if $active }} active{{ end }}">
+            <a href="{{ .URL }}">{{ .Name }}</a>
+            {{ if .HasChildren }}
+              <ul class="sub">
+                {{ range .Children }}<li><a href="{{ .URL }}">{{ .Name }}</a></li>{{ end }}
+              </ul>
+            {{ else if eq .Name "Publications" }}
+              <ul class="sub sub-wide">
+                {{ range hugo.Data.topics }}<li><a href="{{ printf "/publications/%s/" .slug | relURL }}">{{ .title }}</a></li>{{ end }}
+              </ul>
+            {{ end }}
+          </li>
+        {{ end }}
+      </ul>
+    </nav>
+  </div>
+</header>

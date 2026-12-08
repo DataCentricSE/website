@@ -1,0 +1,57 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">University of Pannonia · Department of Process Engineering</p>
+    <h1>Data-Centric Systems Engineering</h1>
+    <ul class="missions">
+      {{ range hugo.Data.home.missions }}
+        <li><strong>{{ .verb }}</strong> {{ .text }}</li>
+      {{ end }}
+    </ul>
+  </div>
+</section>
+
+<section class="wrap block">
+  <h2 class="section-title">Main Research Areas</h2>
+  <div class="cards cards-2">
+    {{ range hugo.Data.home.research_areas }}
+      <article class="card">
+        <h3>{{ .title }}</h3>
+        <p class="muted">{{ .summary }}</p>
+        <ul>{{ range .items }}<li>{{ . }}</li>{{ end }}</ul>
+      </article>
+    {{ end }}
+  </div>
+</section>
+
+<section class="wrap block">
+  <div class="split-head">
+    <h2 class="section-title">Latest news</h2>
+    <a href="{{ "/about-us/news/" | relURL }}">All news →</a>
+  </div>
+  <ul class="news-list">
+    {{ $news := where site.RegularPages "Section" "about-us" }}
+    {{ $news = where $news "File.Dir" "about-us/news/" }}
+    {{ range first 3 $news.ByDate.Reverse }}
+      <li><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006/01/02" }}</time><div>{{ .Content }}</div></li>
+    {{ end }}
+  </ul>
+</section>
+
+<section class="wrap block">
+  <h2 class="section-title">Publication Topics</h2>
+  <div class="topics">
+    {{ range hugo.Data.topics }}
+      {{ $slug := .slug }}
+      {{ $n := len (where hugo.Data.publications "topics" "intersect" (slice $slug)) }}
+      <a class="topic" href="{{ printf "/publications/%s/" .slug | relURL }}">
+        <span>{{ .title }}</span><small>{{ $n }} {{ cond (eq $n 1) "item" "items" }}</small>
+      </a>
+    {{ end }}
+  </div>
+</section>
+
+<section class="wrap block contact">
+  <p>If you are interested in our work, please contact Alex Kummer: <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+</section>
+{{ end }}
